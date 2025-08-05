@@ -1,0 +1,10 @@
+
+.carousel-item img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.card img {
+  max-height: 180px;
+  object-fit: cover;
+}
