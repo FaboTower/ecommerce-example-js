@@ -12,6 +12,19 @@ if (localStorage.getItem("carrito")) {
     actualizarCarrito();
 }
 
+ document.addEventListener("DOMContentLoaded", (event) => {
+  gsap.registerPlugin(Draggable);
+  Draggable.create(".card", {
+    type: "rotation",
+  inertia: true
+    });
+ });
+
+
+
+
+
+
 
 const bienvenida = document.getElementById("bienvenida");
 if (bienvenida) {
